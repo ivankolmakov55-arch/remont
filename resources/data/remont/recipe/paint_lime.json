@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "minecraft:bucket",
+  "minecraft:clay_ball",
+  "minecraft:lime_dye"
+ ],
+ "result": {
+  "id": "remont:paint_lime",
+  "count": 1
+ }
+}

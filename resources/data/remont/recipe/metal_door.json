@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "II",
+  "IR",
+  "II"
+ ],
+ "key": {
+  "R": "minecraft:redstone",
+  "I": "minecraft:iron_ingot"
+ },
+ "result": {
+  "id": "remont:metal_door",
+  "count": 2
+ }
+}

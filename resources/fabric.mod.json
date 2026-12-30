@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "remont",
+  "version": "1.0.0",
+  "name": "Ремонт",
+  "description": "Штукатурка, краска, штробы, кабели, окна, двери и мусорный бак.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.remont.Remont"] },
+  "depends": { "fabricloader": ">=0.20.0", "minecraft": "~26.4", "java": ">=25", "fabric-api": "*" }
+}

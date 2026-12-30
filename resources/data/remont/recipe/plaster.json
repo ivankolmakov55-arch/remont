@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "minecraft:sand",
+  "minecraft:clay_ball",
+  "minecraft:bone_meal"
+ ],
+ "result": {
+  "id": "remont:plaster",
+  "count": 16
+ }
+}

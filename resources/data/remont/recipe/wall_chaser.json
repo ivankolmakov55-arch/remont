@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "II ",
+  "IRD",
+  "I  "
+ ],
+ "key": {
+  "D": "minecraft:diamond",
+  "R": "minecraft:redstone",
+  "I": "minecraft:iron_ingot"
+ },
+ "result": {
+  "id": "remont:wall_chaser",
+  "count": 1
+ }
+}

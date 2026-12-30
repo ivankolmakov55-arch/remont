@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "PP",
+  "PI",
+  "PP"
+ ],
+ "key": {
+  "P": "minecraft:oak_planks",
+  "I": "minecraft:iron_ingot"
+ },
+ "result": {
+  "id": "remont:interior_door",
+  "count": 2
+ }
+}

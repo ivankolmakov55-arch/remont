@@ -1,0 +1,16 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "QQ",
+  "QG",
+  "QQ"
+ ],
+ "key": {
+  "Q": "minecraft:quartz",
+  "G": "minecraft:glass_pane"
+ },
+ "result": {
+  "id": "remont:pvc_door",
+  "count": 2
+ }
+}

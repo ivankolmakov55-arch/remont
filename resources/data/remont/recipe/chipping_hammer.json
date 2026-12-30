@@ -1,0 +1,17 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  "II ",
+  "IRF",
+  "I  "
+ ],
+ "key": {
+  "F": "minecraft:flint",
+  "R": "minecraft:redstone",
+  "I": "minecraft:iron_ingot"
+ },
+ "result": {
+  "id": "remont:chipping_hammer",
+  "count": 1
+ }
+}

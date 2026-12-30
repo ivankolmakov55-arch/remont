@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "minecraft:bucket",
+  "minecraft:clay_ball",
+  "minecraft:light_gray_dye"
+ ],
+ "result": {
+  "id": "remont:paint_light_gray",
+  "count": 1
+ }
+}

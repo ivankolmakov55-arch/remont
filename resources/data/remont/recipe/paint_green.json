@@ -1,0 +1,12 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "ingredients": [
+  "minecraft:bucket",
+  "minecraft:clay_ball",
+  "minecraft:green_dye"
+ ],
+ "result": {
+  "id": "remont:paint_green",
+  "count": 1
+ }
+}
