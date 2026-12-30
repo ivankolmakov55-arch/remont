@@ -1,0 +1,7 @@
+{
+ "parent": "minecraft:block/door_top_left",
+ "textures": {
+  "top": "remont:block/interior_door_top",
+  "bottom": "remont:block/interior_door_bottom"
+ }
+}

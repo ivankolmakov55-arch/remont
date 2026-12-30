@@ -1,0 +1,12 @@
+{
+ "parent": "minecraft:block/cube",
+ "textures": {
+  "particle": "remont:block/bare",
+  "up": "remont:block/bare",
+  "down": "remont:block/bare",
+  "south": "remont:block/bare",
+  "east": "remont:block/bare",
+  "west": "remont:block/bare",
+  "north": "remont:block/chased"
+ }
+}
