@@ -1,0 +1,193 @@
+{
+ "variants": {
+  "finish=plaster": {
+   "model": "remont:block/wall_plaster"
+  },
+  "finish=white": {
+   "model": "remont:block/wall_paint_white"
+  },
+  "finish=orange": {
+   "model": "remont:block/wall_paint_orange"
+  },
+  "finish=magenta": {
+   "model": "remont:block/wall_paint_magenta"
+  },
+  "finish=light_blue": {
+   "model": "remont:block/wall_paint_light_blue"
+  },
+  "finish=yellow": {
+   "model": "remont:block/wall_paint_yellow"
+  },
+  "finish=lime": {
+   "model": "remont:block/wall_paint_lime"
+  },
+  "finish=pink": {
+   "model": "remont:block/wall_paint_pink"
+  },
+  "finish=gray": {
+   "model": "remont:block/wall_paint_gray"
+  },
+  "finish=light_gray": {
+   "model": "remont:block/wall_paint_light_gray"
+  },
+  "finish=cyan": {
+   "model": "remont:block/wall_paint_cyan"
+  },
+  "finish=purple": {
+   "model": "remont:block/wall_paint_purple"
+  },
+  "finish=blue": {
+   "model": "remont:block/wall_paint_blue"
+  },
+  "finish=brown": {
+   "model": "remont:block/wall_paint_brown"
+  },
+  "finish=green": {
+   "model": "remont:block/wall_paint_green"
+  },
+  "finish=red": {
+   "model": "remont:block/wall_paint_red"
+  },
+  "finish=black": {
+   "model": "remont:block/wall_paint_black"
+  },
+  "finish=cut,facing=north,horizontal=false": {
+   "model": "remont:block/wall_cut"
+  },
+  "finish=cut,facing=east,horizontal=false": {
+   "model": "remont:block/wall_cut",
+   "y": 90
+  },
+  "finish=cut,facing=south,horizontal=false": {
+   "model": "remont:block/wall_cut",
+   "y": 180
+  },
+  "finish=cut,facing=west,horizontal=false": {
+   "model": "remont:block/wall_cut",
+   "y": 270
+  },
+  "finish=cut,facing=up,horizontal=false": {
+   "model": "remont:block/wall_cut",
+   "x": 270
+  },
+  "finish=cut,facing=down,horizontal=false": {
+   "model": "remont:block/wall_cut",
+   "x": 90
+  },
+  "finish=chased,facing=north,horizontal=false,cable=false": {
+   "model": "remont:block/wall_chased"
+  },
+  "finish=chased,facing=east,horizontal=false,cable=false": {
+   "model": "remont:block/wall_chased",
+   "y": 90
+  },
+  "finish=chased,facing=south,horizontal=false,cable=false": {
+   "model": "remont:block/wall_chased",
+   "y": 180
+  },
+  "finish=chased,facing=west,horizontal=false,cable=false": {
+   "model": "remont:block/wall_chased",
+   "y": 270
+  },
+  "finish=chased,facing=up,horizontal=false,cable=false": {
+   "model": "remont:block/wall_chased",
+   "x": 270
+  },
+  "finish=chased,facing=down,horizontal=false,cable=false": {
+   "model": "remont:block/wall_chased",
+   "x": 90
+  },
+  "finish=chased,facing=north,horizontal=false,cable=true": {
+   "model": "remont:block/wall_cable"
+  },
+  "finish=chased,facing=east,horizontal=false,cable=true": {
+   "model": "remont:block/wall_cable",
+   "y": 90
+  },
+  "finish=chased,facing=south,horizontal=false,cable=true": {
+   "model": "remont:block/wall_cable",
+   "y": 180
+  },
+  "finish=chased,facing=west,horizontal=false,cable=true": {
+   "model": "remont:block/wall_cable",
+   "y": 270
+  },
+  "finish=chased,facing=up,horizontal=false,cable=true": {
+   "model": "remont:block/wall_cable",
+   "x": 270
+  },
+  "finish=chased,facing=down,horizontal=false,cable=true": {
+   "model": "remont:block/wall_cable",
+   "x": 90
+  },
+  "finish=cut,facing=north,horizontal=true": {
+   "model": "remont:block/wall_cut_h"
+  },
+  "finish=cut,facing=east,horizontal=true": {
+   "model": "remont:block/wall_cut_h",
+   "y": 90
+  },
+  "finish=cut,facing=south,horizontal=true": {
+   "model": "remont:block/wall_cut_h",
+   "y": 180
+  },
+  "finish=cut,facing=west,horizontal=true": {
+   "model": "remont:block/wall_cut_h",
+   "y": 270
+  },
+  "finish=cut,facing=up,horizontal=true": {
+   "model": "remont:block/wall_cut_h",
+   "x": 270
+  },
+  "finish=cut,facing=down,horizontal=true": {
+   "model": "remont:block/wall_cut_h",
+   "x": 90
+  },
+  "finish=chased,facing=north,horizontal=true,cable=false": {
+   "model": "remont:block/wall_chased_h"
+  },
+  "finish=chased,facing=east,horizontal=true,cable=false": {
+   "model": "remont:block/wall_chased_h",
+   "y": 90
+  },
+  "finish=chased,facing=south,horizontal=true,cable=false": {
+   "model": "remont:block/wall_chased_h",
+   "y": 180
+  },
+  "finish=chased,facing=west,horizontal=true,cable=false": {
+   "model": "remont:block/wall_chased_h",
+   "y": 270
+  },
+  "finish=chased,facing=up,horizontal=true,cable=false": {
+   "model": "remont:block/wall_chased_h",
+   "x": 270
+  },
+  "finish=chased,facing=down,horizontal=true,cable=false": {
+   "model": "remont:block/wall_chased_h",
+   "x": 90
+  },
+  "finish=chased,facing=north,horizontal=true,cable=true": {
+   "model": "remont:block/wall_cable_h"
+  },
+  "finish=chased,facing=east,horizontal=true,cable=true": {
+   "model": "remont:block/wall_cable_h",
+   "y": 90
+  },
+  "finish=chased,facing=south,horizontal=true,cable=true": {
+   "model": "remont:block/wall_cable_h",
+   "y": 180
+  },
+  "finish=chased,facing=west,horizontal=true,cable=true": {
+   "model": "remont:block/wall_cable_h",
+   "y": 270
+  },
+  "finish=chased,facing=up,horizontal=true,cable=true": {
+   "model": "remont:block/wall_cable_h",
+   "x": 270
+  },
+  "finish=chased,facing=down,horizontal=true,cable=true": {
+   "model": "remont:block/wall_cable_h",
+   "x": 90
+  }
+ }
+}
